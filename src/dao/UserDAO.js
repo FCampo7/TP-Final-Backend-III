@@ -17,6 +17,10 @@ export default class UserDAO {
         return await userModel.create(data);
     }
 
+    async createMany(data) {
+        return await userModel.insertMany(data);
+    }
+
     async update(id, data) {
         return await userModel.findByIdAndUpdate(id, data, { new: true });
     }

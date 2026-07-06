@@ -6,6 +6,7 @@ export default class UserDTO {
         this.email = user.email;
         this.role = user.role;
         this.cart = user.cart;
+        this.pets = user.pets;
         // La contraseña y otros datos sensibles NO se exponen
     }
 }

@@ -32,6 +32,13 @@ const userSchema = new mongoose.Schema({
         type: String,
         default: "user"
     },
+    pets: {
+        type: [{
+            type: mongoose.Schema.Types.ObjectId,
+            ref: "pets"
+        }],
+        default: []
+    },
     resetPasswordToken: {
         type: String
     },
