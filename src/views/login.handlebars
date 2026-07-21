@@ -27,7 +27,6 @@
         const result = await response.json();
         if (response.ok) {
             alert("Login exitoso");
-            window.location.replace("/products");
         } else {
             alert("Error: " + result.error);
         }
