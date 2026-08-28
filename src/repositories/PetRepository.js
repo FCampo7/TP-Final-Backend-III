@@ -20,4 +20,8 @@ export default class PetRepository {
     async createManyPets(data) {
         return await this.dao.createMany(data);
     }
+
+    async updatePet(id, data) {
+        return await this.dao.update(id, data);
+    }
 }

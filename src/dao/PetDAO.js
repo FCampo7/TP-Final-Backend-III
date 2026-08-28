@@ -16,4 +16,8 @@ export default class PetDAO {
     async createMany(data) {
         return await petModel.insertMany(data);
     }
+
+    async update(id, data) {
+        return await petModel.findByIdAndUpdate(id, data, { new: true });
+    }
 }
